@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Servidor da Makolp | Minecraft</title>
+<meta name="description" content="Servidor de Minecraft da Makolp. Tem Java e Bedrock, é só copiar o IP e entrar.">
+<meta name="theme-color" content="#080F24">
+<link rel="icon" href="shark-happy.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="glow" aria-hidden="true"></div>
+<img class="corner" src="shark-peek.png" alt="" width="84">
+
+<div class="hud">
+  <div class="hud-i" id="viewsPill" hidden><svg viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg><b id="views">0</b></div>
+</div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#inicio"><img src="avatar.png" alt="" width="32" height="32">MAKO</a>
+  <nav class="links" aria-label="Principal"><a href="#inicio">Início</a><a href="#servidor">Servidor</a><a href="#comunidade">Comunidade</a><a href="#como">Como entrar</a></nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-in">
+    <div class="hero-txt">
+      <span class="chip rv"><span id="greet">Boas festas</span>, bora jogar</span>
+      <h1 class="rv" style="--i:1"><span class="big">Entre no</span><span class="script">servidor da Makolp</span></h1>
+      <p class="lede rv" style="--i:2">Copia o IP, cola no Minecraft e vem jogar com a gente. Tem Java e Bedrock.</p>
+      <div class="row rv" style="--i:3">
+        <a class="btn btn-pill elastic" href="#servidor">COPIAR IP <i class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+        <a class="btn btn-ghost elastic" href="https://www.tiktok.com/@itsmakolp?_r=1&_t=ZS-9BXyAkZ48o9" target="_blank" rel="noopener noreferrer">TikTok</a>
+      </div>
+      <div class="proof rv" style="--i:4"><img src="avatar.png" alt="Makolp" width="38" height="38"><span><b>@itsmakolp</b><br>Segue lá no TikTok</span></div>
+    </div>
+    <div class="hero-art rv" style="--i:2">
+      <i class="ring"></i><i class="ring r2"></i>
+      <img class="s-gift" src="shark-gift.png" alt="Tubarão natalino com presente" width="460">
+      <img class="s-happy" src="shark-happy.png" alt="" width="96">
+    </div>
+  </div>
+  <div class="strip rv lights">
+    <div><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/></svg><b>JAVA E BEDROCK</b><span>PC, celular e console.</span></div>
+    <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><b>ENTRA RÁPIDO</b><span>Leva menos de 1 minuto.</span></div>
+    <div><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M16 5a3.5 3.5 0 0 1 0 7M18 14.8c2 .6 3.2 2.3 3.5 5.2"/></svg><b>COMUNIDADE</b><span>Vem jogar com a galera.</span></div>
+    <div><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.200L22 19l-2.200.8L19 22l-.8-2.200L16 19l2.200-.8z"/></svg><b>NATAL</b><span>Neve e luzinha no site.</span></div>
+  </div>
+</section>
+
+<section class="light" id="servidor">
+  <span class="wm">Natal</span>
+  <div class="wrap two">
+    <div>
+      <p class="eyebrow rv">O SERVIDOR</p>
+      <h2 class="rv" style="--i:1">É SÓ COPIAR O IP<br>E ENTRAR</h2>
+      <ul class="checks rv" style="--i:2">
+        <li>Roda no Minecraft Java e no Bedrock</li><li>Copia o IP com um toque</li><li>Mostra se o servidor tá online agora</li><li>Dá pra jogar no PC, celular ou console</li><li>Comunidade rolando nas redes</li>
+      </ul>
+      <a class="btn btn-pill dark elastic rv" style="--i:3" href="#como">COMO ENTRAR <i class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+    </div>
+    <aside class="inc rv" style="--i:2">
+      <img class="deco" src="shark-cool.png" alt="" width="78">
+      <p class="inc-t">CONEXÃO</p>
+      <div class="ipc"><div class="ipc-h"><span class="badge-s">JAVA</span><span class="status" data-status="java" data-host="servidor-da-makolp-b140b2.bedrock.shulkerboxes.com"><i></i><em>Verificando…</em></span></div>
+        <small>PC · Windows, Mac e Linux</small>
+        <div class="ip"><code>servidor-da-mako-b140b2.play.shulkerboxes.com</code><button class="btn btn-solid sm elastic" data-ip="servidor-da-makolp-b140b2.play.shulkerboxes.com">Copiar</button></div></div>
+      <div class="ipc"><div class="ipc-h"><span class="badge-s">BEDROCK</span><span class="status" data-status="bedrock" data-host="servidor-da-makolp-b140b2.bedrock.shulkerboxes.com"><i></i><em>Verificando…</em></span></div>
+        <small>Celular, console e Windows</small>
+        <div class="ip"><code>servidor-da-mako-b140b2.bedrock.shulkerboxes.com</code><button class="btn btn-solid sm elastic" data-ip="servidor-da-makolp-b140b2.bedrock.shulkerboxes.com">Copiar</button></div></div>
+    </aside>
+  </div>
+</section>
+
+<section class="band">
+  <p class="eyebrow rv">VAMOS</p>
+  <h2 class="rv" style="--i:1">JOGAR JUNTO.</h2>
+  <div class="band-i rv" style="--i:2">
+    <div><svg viewBox="0 0 24 24"><path d="M12 3l9 8H3zM12 11l8 7H4zM12 18v3"/></svg>Jogue com a galera</div>
+    <div><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 12h16M12 4v16"/></svg>Construa e explore</div>
+    <div><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.800A4.500 4.500 0 0 1 20 10c0 6-8 11-8 11z"/></svg>Faça amizades</div>
+    <div><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/></svg>Fique por dentro das novidades</div>
+    <div><svg viewBox="0 0 24 24"><path d="M12 3l1.800 5.200L19 10l-5.200 1.800L12 17l-1.800-5.200L5 10l5.200-1.800z"/></svg>Curta o Natal</div>
+  </div>
+</section>
+
+<section class="comm" id="comunidade">
+  <div class="wrap two-c">
+    <div>
+      <p class="eyebrow rv">COMUNIDADE</p>
+      <h2 class="rv" style="--i:1">VEM JOGAR<br>COM A GENTE.</h2>
+    </div>
+    <div class="cards3">
+      <article class="card rv" style="--i:1"><span class="badge-s">TIKTOK</span><h4>@itsmakolp</h4><p>Vídeos e novidades da Makolp.</p><a class="btn btn-ghost sm elastic" href="https://www.tiktok.com/@itsmakolp?_r=1&_t=ZS-9BXyAkZ48o9" target="_blank" rel="noopener noreferrer">Abrir TikTok</a></article>
+      <article class="card rv" style="--i:2"><img class="deco" src="shark-gg.png" alt="" width="70"><span class="badge-s dc">DISCORD</span><h4>Nosso Discord</h4><p>Troca ideia, tira dúvida e acha gente pra jogar.</p><a class="btn btn-discord sm elastic" href="https://discord.gg/cXVtByVQXn" target="_blank" rel="noopener noreferrer">Entrar</a></article>
+      <article class="card rv" style="--i:3"><img class="deco" src="shark-think.png" alt="" width="74"><span class="badge-s">SOBRE</span><h4>Sobre o servidor</h4><p>Servidor de Minecraft da Makolp pra construir, explorar e jogar com a galera.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="como">
+  <div class="wrap">
+    <p class="eyebrow rv">PASSO A PASSO</p>
+    <h2 class="rv" style="--i:1">COMO ENTRAR</h2>
+    <div class="steps">
+      <div class="step rv" style="--i:1"><span>1</span><b>Abra o Minecraft</b><p>Java ou Bedrock, o que você preferir.</p></div>
+      <div class="step rv" style="--i:2"><span>2</span><b>Vá em Servidores</b><p>Adicionar servidor.</p></div>
+      <div class="step rv" style="--i:3"><span>3</span><b>Cole o IP</b><p>É só usar o botão de copiar lá em cima.</p></div>
+      <div class="step rv" style="--i:4"><span>4</span><b>Joga!</b><p>E segue a Makolp no TikTok.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap cta-in">
+    <div><h2 class="rv">BORA<br>ENTRAR?</h2><div class="row rv" style="--i:1"><a class="btn btn-pill dark elastic" href="#servidor">COPIAR IP <i class="arr"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></div></div>
+    <img class="rv" src="shark-sleep.png" alt="" width="200">
+  </div>
+</section>
+</main>
+<footer class="foot">Site feito pra comunidade da Makolp. Sem ligação com a Mojang nem com a Microsoft.</footer>
+<div id="toast" role="status">IP copiado!</div>
+<script src="script.js" defer></script>
+</body>
+</html>

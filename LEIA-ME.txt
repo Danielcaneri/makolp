@@ -1,0 +1,6 @@
+Site da Makolp.
+
+Hospedar: sobe essa pasta inteira no Vercel, sem build.
+
+Contador de visitas: no Vercel vai em Storage, cria um Upstash Redis (plano grátis),
+conecta no projeto e faz o deploy de novo. Sem isso o contador não aparece, o resto funciona.
